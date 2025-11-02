@@ -1,7 +1,6 @@
 package com.example.demo;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
-import static org.junit.jupiter.api.Assertions.assertNull;
 
 import org.junit.jupiter.api.Test;
 
@@ -14,6 +13,6 @@ class GreetingTest {
 
 	@Test
 	void testHelloNull() {
-		assertNull(new Greeting().hello());
+		assertEquals("Hello", new Greeting().hello(null));
 	}
 }
