@@ -1,6 +1,6 @@
 package com.example.demo;
 
-import static org.junit.jupiter.api.Assertions.fail;
+import static org.junit.jupiter.api.Assertions.assertEquals;
 
 import org.junit.jupiter.api.Test;
 
@@ -8,6 +8,6 @@ class GreetingTest {
 
 	@Test
 	void testHelloBasic() {
-		fail("Deliberate failure for initial TDD setup");
+		assertEquals("Hello", new Greeting().hello());
 	}
 }
